@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA33388</ID>
+    </TitleID>
+    <Metadata Title="Resident Evil 4" Name="macOS Memory Workaround" Notes="Works around memory mapping issue on macOS. Moves the RE Engine GPU virtual address allocators from 0x2000000000/0x1E00000000 to 0xA000000000/0x9E00000000." Author="zeescriptdev" PatchVer="1.0" AppVer="01.00" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x7a7f8e9" Value="A0"/>
+            <Line Type="bytes" Address="0x7a800cd" Value="9E"/>
+        </PatchList>
+    </Metadata>
+</Patch>
