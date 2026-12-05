@@ -305,7 +305,7 @@
             <Line Type="bytes" Address="0x024A70CE" Value="C5F8104140C4E279180D3C8E8600C5F859C1C5F81180A00000009090909090909090909090909090909090909090909090909090"/>
         </PatchList>
     </Metadata>
-    <Metadata Title="Final Fantasy XV Episode Duscae" Author="WawWeFix" AppVer="01.02" AppElf="eboot.bin" Name="Resolution 3840x2160" Note="3840x2160 rendering and native output." PatchVer="4.0" isEnabled="true">
+    <Metadata Title="Final Fantasy XV Episode Duscae" Author="WawWeFix" AppVer="01.02" AppElf="eboot.bin" Name="Resolution 3840x2160" Note="3840x2160 rendering and native output." PatchVer="4.0" isEnabled="false">
         <PatchList>
             <Line Type="bytes" Address="0x01907B48" Value="9090"/>
             <Line Type="bytes" Address="0x0190744F" Value="909090"/>
@@ -332,7 +332,7 @@
             <Line Type="bytes" Address="0x024A70CE" Value="C5F8104140C4E279180D3C8E8600C5F859C1C5F81180A00000009090909090909090909090909090909090909090909090909090"/>
         </PatchList>
     </Metadata>
-    <Metadata Title="Final Fantasy XV Episode Duscae" Name="60 FPS" Note="WIP" Author="Redcold" PatchVer="1.0" AppVer="01.02" AppElf="eboot.bin" isEnabled="true">
+    <Metadata Title="Final Fantasy XV Episode Duscae" Name="60 FPS" Note="WIP" Author="Redcold" PatchVer="1.0" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
         <PatchList>
             <Line Type="bytes" Address="0x01949720" Value="8B470C83F81E7505B83C000000C3"/>
         </PatchList>
