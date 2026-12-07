@@ -4,7 +4,19 @@
         <ID>CUSA00236</ID>
         <ID>CUSA00176</ID>
     </TitleID>
-    <Metadata Title="Dead Nation: Apocalypse Edition" Name="60 FPS - CUSA00236" Note="Enables 60 FPS gameplay. Use only for CUSA00236." Author="cuesta4" PatchVer="2.1" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="CUSA00236 - Resolution 4K" Note="Renders the game at 3840x2160 instead of 1920x1080 (about 3x the GPU work)." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x01088010" Value="e9ebcb72009090"/>
+            <Line Type="bytes" Address="0x017b4c00" Value="48b8000f00007008000049894708e904348dff"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="CUSA00236 - Resolution 1440p" Note="Renders the game at 2560x1440 instead of 1920x1080." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x01088010" Value="e9ebcb72009090"/>
+            <Line Type="bytes" Address="0x017b4c00" Value="48b8000a0000a005000049894708e904348dff"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="CUSA00236 - Framerate 60 FPS" Note="Enables 60 FPS gameplay." Author="cuesta4" PatchVer="2.1" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
         <PatchList>
             <Line Type="bytes" Address="0x0084ff61" Value="58020000"/>
             <Line Type="bytes" Address="0x00893de5" Value="e82611f20090"/>
@@ -72,7 +84,7 @@
             <Line Type="bytes" Address="0x011c9941" Value="e92abd5e00909090"/>
         </PatchList>
     </Metadata>
-    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Balanced Lighting - CUSA00236" Note="Trims a few lighting passes with little visual impact. Use only for CUSA00236." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="CUSA00236 - Lighting Balanced" Note="Trims a few lighting passes with little visual impact." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
         <PatchList>
             <Line Type="bytes" Address="0x0085a892" Value="4183ff04"/>
             <Line Type="bytes" Address="0x0085a89c" Value="4183fc03"/>
@@ -81,12 +93,24 @@
             <Line Type="bytes" Address="0x0085af13" Value="4183fc03"/>
         </PatchList>
     </Metadata>
-    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Reduced Auxiliary Rendering - CUSA00236" Note="Skips an auxiliary render pass for a small performance gain. Use only for CUSA00236." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="CUSA00236 - Rendering Reduced Auxiliary" Note="Skips an auxiliary render pass for a small performance gain. Also disables the whole HUD." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
         <PatchList>
             <Line Type="bytes" Address="0x00851885" Value="9090909090"/>
         </PatchList>
     </Metadata>
-    <Metadata Title="Dead Nation: Apocalypse Edition" Name="60 FPS - CUSA00176" Note="Enables 60 FPS gameplay. Use only for CUSA00176." Author="cuesta4" PatchVer="2.1" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="CUSA00176 - Resolution 4K" Note="Renders the game at 3840x2160 instead of 1920x1080 (about 3x the GPU work)." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x01088240" Value="e9bbf772009090"/>
+            <Line Type="bytes" Address="0x017b7a00" Value="48b8000f00007008000049894708e934088dff"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="CUSA00176 - Resolution 1440p" Note="Renders the game at 2560x1440 instead of 1920x1080." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x01088240" Value="e9bbf772009090"/>
+            <Line Type="bytes" Address="0x017b7a00" Value="48b8000a0000a005000049894708e934088dff"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="CUSA00176 - Framerate 60 FPS" Note="Enables 60 FPS gameplay." Author="cuesta4" PatchVer="2.1" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
         <PatchList>
             <Line Type="bytes" Address="0x00850001" Value="58020000"/>
             <Line Type="bytes" Address="0x00893e85" Value="e88614f20090"/>
@@ -152,7 +176,7 @@
             <Line Type="bytes" Address="0x011c9b71" Value="e9fabe5e00909090"/>
         </PatchList>
     </Metadata>
-    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Balanced Lighting - CUSA00176" Note="Trims a few lighting passes with little visual impact. Use only for CUSA00176." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="CUSA00176 - Lighting Balanced" Note="Trims a few lighting passes with little visual impact." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
         <PatchList>
             <Line Type="bytes" Address="0x0085a932" Value="4183ff04"/>
             <Line Type="bytes" Address="0x0085a93c" Value="4183fc03"/>
@@ -161,7 +185,7 @@
             <Line Type="bytes" Address="0x0085afb3" Value="4183fc03"/>
         </PatchList>
     </Metadata>
-    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Reduced Auxiliary Rendering - CUSA00176" Note="Skips an auxiliary render pass for a small performance gain. Use only for CUSA00176." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="CUSA00176 - Rendering Reduced Auxiliary" Note="Skips an auxiliary render pass for a small performance gain. Also disables the whole HUD." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
         <PatchList>
             <Line Type="bytes" Address="0x00851925" Value="9090909090"/>
         </PatchList>
