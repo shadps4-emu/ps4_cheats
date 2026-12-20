@@ -1,0 +1,294 @@
+<?xml version="1.0"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA00176</ID>
+    </TitleID>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Resolution - 4K" Note="Renders at 3840x2160. Enable only one resolution patch." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x01088240" Value="e9bbf772009090"/>
+            <Line Type="bytes" Address="0x017b7a00" Value="48b8000f00007008000049894708e934088dff"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Resolution - 1440p" Note="Renders at 2560x1440. Enable only one resolution patch." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x01088240" Value="e9bbf772009090"/>
+            <Line Type="bytes" Address="0x017b7a00" Value="48b8000a0000a005000049894708e934088dff"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Resolution - 720p" Note="Renders at 1280x720. Enable only one resolution patch." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x01088240" Value="e9bbf772009090"/>
+            <Line Type="bytes" Address="0x017b7a00" Value="48b800050000d002000049894708e934088dff"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Resolution - 480p" Note="Renders at 854x480. Enable only one resolution patch." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x01088240" Value="e9bbf772009090"/>
+            <Line Type="bytes" Address="0x017b7a00" Value="48b856030000e001000049894708e934088dff"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="FPS - 60" Note="Enable only one FPS patch. Includes fixes for R2 interactions, player movement and zombie animations." Author="cuesta4" PatchVer="2.2" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x00850001" Value="58020000"/>
+            <Line Type="bytes" Address="0x00893e85" Value="e88614f20090"/>
+            <Line Type="bytes" Address="0x00893f02" Value="e83914f20090"/>
+            <Line Type="bytes" Address="0x013bd9f0" Value="0000003f0000003f0000003f0000003f"/>
+            <Line Type="bytes" Address="0x013bda5c" Value="59d69f3d"/>
+            <Line Type="bytes" Address="0x013bda60" Value="64127bbe"/>
+            <Line Type="bytes" Address="0x011f04f7" Value="e8744e5c009090909090"/>
+            <Line Type="bytes" Address="0x01088296" Value="be00000000"/>
+            <Line Type="bytes" Address="0x010a78ac" Value="c745bc03000000"/>
+            <Line Type="bytes" Address="0x01088892" Value="e909d27200909090"/>
+            <Line Type="bytes" Address="0x017b5aa0" Value="418b763883f8020f82262e8dffe9e82d8dff"/>
+            <Line Type="bytes" Address="0x013b8034" Value="00007042"/>
+            <Line Type="bytes" Address="0x008b6a5a" Value="8988883c"/>
+            <Line Type="bytes" Address="0x008b6a66" Value="00007042"/>
+            <Line Type="bytes" Address="0x013c5c58" Value="2ef9643f"/>
+            <Line Type="bytes" Address="0x008b88c1" Value="8988883c"/>
+            <Line Type="bytes" Address="0x013c5c78" Value="00007042"/>
+            <Line Type="bytes" Address="0x009f8f4d" Value="8988883c"/>
+            <Line Type="bytes" Address="0x013c603c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x013bb4a8" Value="8988883c"/>
+            <Line Type="bytes" Address="0x013bb4ac" Value="8988883c"/>
+            <Line Type="bytes" Address="0x01685914" Value="8988883c"/>
+            <Line Type="bytes" Address="0x017b4e00" Value="0000803f"/>
+            <Line Type="bytes" Address="0x017b4e04" Value="00000000"/>
+            <Line Type="bytes" Address="0x017b4e10" Value="00000080000000800000008000000080"/>
+            <Line Type="bytes" Address="0x017b4e20" Value="e8eb168dff488945d8488b4b184885c9742f488b53084885d27426488b4118482b45d87e1cc4e1fa2ac0c5fa590566308300c5fa104a0cc5f258c9c5f82ec1770d4c89f7e8a77d90ffe95cb28fffe9dd1500009090"/>
+            <Line Type="bytes" Address="0x017b4e80" Value="4183bd88040000000f8ecd0000004154415631db498bbcdd801c00004531e4488d05fa3b01004839077529488b4f684885c97420488d05c53a010048390175148b477083f801770c488d04404c8da4c15005000041f6859c1200000174424d85e474190fb7477a66c7477a00004d8b342441090424f7d04121442404488b07498bb550200000c5fa1085ecfdffffc5fa58c0ff50104d85e4742d4d893424eb274d85e47422488b05641a8400e8cf11000090750f418b4c2404f7d141230c24660b4f7a66894f7a48ffc3413b9d880400000f8c3dffffff415e415ce9f9c10bff"/>
+            <Line Type="bytes" Address="0x00886d71" Value="48c7407400000000909090"/>
+            <Line Type="bytes" Address="0x00886bfb" Value="48c7477400000000909090"/>
+            <Line Type="bytes" Address="0x017b5310" Value="c5fa1015e8faffffc4c16a5c5520c5ea5f15defaffffc5ea51d2c5ea5c15cefaffffc5e85715d6faffffc5e8c6d200c3"/>
+            <Line Type="bytes" Address="0x017b5340" Value="c5fa1015b8faffffc4c16a5c5528c5ea5f15aefaffffc5ea51d2c5ea5c159efaffffc5e85715a6faffffc5e8c6d200c3"/>
+            <Line Type="bytes" Address="0x017b5370" Value="c4c17a108c24d0030000c5f828d1c5e854158afaffffc5e857d1c5ea5c156efaffffc5e8571576faffffc5ea5f1562faffffc5ea51d2c5ea5c1552faffffc5e857155afaffffc5f0540d52faffffc5f056cac3"/>
+            <Line Type="bytes" Address="0x010b00c2" Value="e9594d7000909090"/>
+            <Line Type="bytes" Address="0x0087111f" Value="e95c3df400909090"/>
+            <Line Type="bytes" Address="0x017b5400" Value="488b05511484004885c0746cc5fa1045b4c5f057c9c5f82ec1765de81f0d000072567446c744241800010000c745b40000000083bae0000000007f3c488b42404885c0740983b8a0000000007f2a488b42604885c0740983b800040000007f18b8ffffffffe90a13a1ffc5fa1045b4c5fa58c0c5fa1145b4e85314a1ffe9f212a1ff"/>
+            <Line Type="bytes" Address="0x011c676f" Value="e98cec5e00"/>
+            <Line Type="bytes" Address="0x017b5490" Value="ffcbd1e83245280f85ff14a1ffc6452a00807d29000f843515a1ff5051525657415041514152415341544155415641574883ec184189f548c78538ffffffffffffff4585ff0f8eb7000000410fbf042483f80d7e05e98b00000083f8010f8c82000000410fbf54240283fa02744583fa01757283f801750d41817c24040000803f7562eb2e83f802750a41837c2404007553eb1f83f804750a41837c2404007544eb1083f806753d41817c24040000803f7532488b45904885c07429488b40284885c07420488b7d80488b7588418b54240c488d0c24ffd0a80174094c89a538ffffffeb27b8100000006641833c24327c05b8200000004901c441ffcfe940ffffff41f6c5017422c6452a014883c418415f415e415d415c415b415a415941585f5e5a5958e92614a1ff4883c418415f415e415d415c415b415a415941585f5e5a5958e9c413a1ff"/>
+            <Line Type="bytes" Address="0x011c6993" Value="e9f8ea5e0090909090"/>
+            <Line Type="bytes" Address="0x017b55e0" Value="0fb64d2ac1e108894c2418e9541ca1ff"/>
+            <Line Type="bytes" Address="0x011c723c" Value="e99fe35e00909090"/>
+            <Line Type="bytes" Address="0x017b55f0" Value="410fbf0c24807d290074184c3ba538ffffff730f83f90d740f83f90e740a83f9137305e96d16a1ff41b601e9f01aa1ff"/>
+            <Line Type="bytes" Address="0x011c6c80" Value="e96be95e00"/>
+            <Line Type="bytes" Address="0x017b5620" Value="807d290074094c3ba538ffffff720441894510c5fa11459ce90016a1ff"/>
+            <Line Type="bytes" Address="0x011c6c34" Value="e9e7e95e0090909090"/>
+            <Line Type="bytes" Address="0x017b5640" Value="488b05111284004885c0744ec5fa1045b4c5f057c9c5f82ec1763fe8df0a000072387428c744241800010000c745b40000000083ba8c000000007f1e837a68007f18b8ffffffffe99ee6a3ffc5fa1045b4c5fa58c0c5fa1145b4e8e1e7a3ffe986e6a3ff"/>
+            <Line Type="bytes" Address="0x011f3d25" Value="e916195c00"/>
+            <Line Type="bytes" Address="0x017b56b0" Value="41ffcdd1e83245280f8596e8a3ffc6452a00807d29000f84d4e8a3ff5051525657415041514152415341544155415641574883ec184189cd48c78538ffffffffffffff4585ff0f8ec8000000410fbf042483f80d7e05e98e00000083f8010f8c85000000410fbf54240283fa02744583fa01757583f801750d41817c24040000803f7565eb2e83f802750a41837c2404007556eb1f83f804750a41837c2404007547eb1083f806754041817c24040000803f7535488b45884885c0742c488b40284885c07423488bbd78ffffff488b7580418b54240c488d0c24ffd0a80174094c89a538ffffffeb35b8200000006641833c24127f13410fbf54240283ea0d83fa057605b8100000004901c441ffcfe92fffffff41f6c5017422c6452a014883c418415f415e415d415c415b415a415941585f5e5a5958e9b4e7a3ff4883c418415f415e415d415c415b415a415941585f5e5a5958e94ae7a3ff"/>
+            <Line Type="bytes" Address="0x011f3f4a" Value="e961175c009090909090"/>
+            <Line Type="bytes" Address="0x017b5810" Value="0fb64d2ac1e108894c2418e917f0a3ff"/>
+            <Line Type="bytes" Address="0x011f482f" Value="e9dc0f5c00909090"/>
+            <Line Type="bytes" Address="0x017b5820" Value="410fbf0c24807d290074184c3ba538ffffff730f83f90d740f83f90e740a83f9137305e9fde9a3ff41b601e9b0eea3ff"/>
+            <Line Type="bytes" Address="0x011f4240" Value="e9db155c00"/>
+            <Line Type="bytes" Address="0x017b5850" Value="807d290074094c3ba538ffffff7203894210c5fa11459ce983e9a3ff"/>
+            <Line Type="bytes" Address="0x011f41e7" Value="e964165c00909090"/>
+            <Line Type="bytes" Address="0x017b5870" Value="488b05e10f84004885c07457c5fa1045b4c5f057c9c5f82ec17648e8af08000072417431c744241800010000c745b400000000837a18007f2a488b42084885c0740983b818010000007f18b8ffffffffe9cd3da1ffc5fa1045b4c5fa58c0c5fa1145b4e8283fa1ffe9b53da1ff"/>
+            <Line Type="bytes" Address="0x011c968d" Value="e9dec15e00"/>
+            <Line Type="bytes" Address="0x017b58e0" Value="ffc9d1e83245280f85ea3fa1ffc6452a00807d29000f842540a1ff5051525657415041514152415341544155415641574883ec184189f548c78538ffffffffffffff4585ff0f8ebc000000410fbf042483f80d7e05e98c00000083f8010f8c83000000410fbf54240283fa02744583fa01757383f801750d41817c24040000803f7563eb2e83f802750a41837c2404007554eb1f83f804750a41837c2404007545eb1083f806753e41817c24040000803f7533488b4424504885c07429488b40284885c07420488b7d80488b7588418b54240c488d0c24ffd0a80174094c89a538ffffffeb2bb820000000410fbf1424ffca83fa127305b8100000004901c441ffcfe93bffffff41f6c5017422c6452a014883c418415f415e415d415c415b415a415941585f5e5a5958e9113fa1ff4883c418415f415e415d415c415b415a415941585f5e5a5958e9aa3ea1ff"/>
+            <Line Type="bytes" Address="0x011c98ce" Value="e90dc05e0090909090"/>
+            <Line Type="bytes" Address="0x017b5a30" Value="0fb64d2ac1e108894c2418e98847a1ff"/>
+            <Line Type="bytes" Address="0x011ca1c0" Value="e96bb85e00909090"/>
+            <Line Type="bytes" Address="0x017b5a40" Value="410fbf0c24807d290074184c3ba538ffffff730f83f90d740f83f90e740a83f9137305e95d41a1ff41b601e90046a1ff"/>
+            <Line Type="bytes" Address="0x011c9bc0" Value="e97bbe5e00"/>
+            <Line Type="bytes" Address="0x017b5a70" Value="807d290074094c3ba538ffffff7203894210c5fa11459ce9ed40a1ff"/>
+            <Line Type="bytes" Address="0x011c9b71" Value="e9fabe5e00909090"/>
+            <Line Type="bytes" Address="0x011c6857" Value="e8a4f75e00"/>
+            <Line Type="bytes" Address="0x017b6000" Value="807d89000f849100000083bbfc010000000f8584000000488d9360bdfeff83bab0010000000f8470000000488b8aa00100004885c90f84600000008b411cffc883f8030f8752000000ffc0488b92600100004885d20f8440000000488b7b188b72103b77100f8530000000488bb210010000493b360f85200000008983fc010000c5fa6f4140c5fa7f8320020000c5fa6f4150c5fa7f8330020000c5fa1045b4c3"/>
+            <Line Type="bytes" Address="0x00886764" Value="e8c2f9f2009090"/>
+            <Line Type="bytes" Address="0x017b6100" Value="80780900751a41807c24f9407c0c807f77007510c6477901eb0ac6477700eb04c647790031c980780900c30f974377408a7379c64379004008731e8b7370c35183b888040000007e2d488b88801c00004885c9742180791e00753383b888040000017e12488b88881c00004885c9740680791e0075188b889c1200006bc901d1c981f9ffffff7f0f97c184c959c3f959c3"/>
+            <Line Type="bytes" Address="0x0089b464" Value="e897aef100"/>
+            <Line Type="bytes" Address="0x017b6300" Value="488b05510584004885c00f8400010000488d15e90c84004c89e9482b88181f0000741b4883f9600f85e300000083b888040000020f8cd60000004883c2188b889c120000ffc1d1e94c392a0f85a700000089c82b42080f84ac00000083f8010f85930000008b420c448b421025ffffff7f4181e0ffffff7f4189c14509c174784439c00f97c0c5fa7e4db8c5f054158d000000c4e37904dab1c5f82ed3410f97c04438c07452c5ea5de3c5ea5febc5d2592d8a000000c5f82ee5763cc5ea59d2c5e259dbc5ea58d3c5ea51d2c5e8c6d200c5e859155700000084c07506c4e37904d2b1c5f8281d35000000c5e055c9c5f056cac5f9d64db84c892a894a08488b45b84889420ceb08488b420c488945b8c5fa104db8c390909090909090909090ffffff7fffffff7fffffff7fffffff7fc555353f07b4343f000000000000000098895e3f909090909090909090909090c5fa5cc1c5fa5c052c000000c5fa590528000000c5fa2cf885ff7e15b850c3000039c70f4ff8ff158c984e00e9689d8ffff390e9619d8fff17b7d13900247449"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="FPS - 120" Note="Enable only one FPS patch. Includes fixes for R2 interactions, player movement and zombie animations. Set Vblank Frequency to 120 Hz for this target." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x00850001" Value="b0040000"/>
+            <Line Type="bytes" Address="0x00893e85" Value="e8f611f20090"/>
+            <Line Type="bytes" Address="0x00893f02" Value="e8c911f20090"/>
+            <Line Type="bytes" Address="0x013bd9f0" Value="1af6953e1af6953e1af6953e1af6953e"/>
+            <Line Type="bytes" Address="0x013bda5c" Value="8015233d"/>
+            <Line Type="bytes" Address="0x013bda60" Value="fb1500be"/>
+            <Line Type="bytes" Address="0x011f04f7" Value="e8244c5c009090909090"/>
+            <Line Type="bytes" Address="0x01088296" Value="be00000000"/>
+            <Line Type="bytes" Address="0x010a78ac" Value="c745bc03000000"/>
+            <Line Type="bytes" Address="0x01088892" Value="e909d27200909090"/>
+            <Line Type="bytes" Address="0x017b5aa0" Value="418b763883f8020f82262e8dffe9e82d8dff"/>
+            <Line Type="bytes" Address="0x013b8034" Value="0000f042"/>
+            <Line Type="bytes" Address="0x008b6a5a" Value="8988083c"/>
+            <Line Type="bytes" Address="0x008b6a66" Value="0000f042"/>
+            <Line Type="bytes" Address="0x013c5c58" Value="1f1c723f"/>
+            <Line Type="bytes" Address="0x008b88c1" Value="8988083c"/>
+            <Line Type="bytes" Address="0x013c5c78" Value="0000f042"/>
+            <Line Type="bytes" Address="0x009f8f4d" Value="8988083c"/>
+            <Line Type="bytes" Address="0x013c603c" Value="8988083c"/>
+            <Line Type="bytes" Address="0x013bb4a8" Value="8988083c"/>
+            <Line Type="bytes" Address="0x013bb4ac" Value="8988083c"/>
+            <Line Type="bytes" Address="0x01685914" Value="8988083c"/>
+            <Line Type="bytes" Address="0x017b4e00" Value="0000803f"/>
+            <Line Type="bytes" Address="0x017b4e04" Value="00000000"/>
+            <Line Type="bytes" Address="0x017b4e10" Value="00000080000000800000008000000080"/>
+            <Line Type="bytes" Address="0x017b4e20" Value="e8eb168dff488945d8488b4b184885c9742f488b53084885d27426488b4118482b45d87e1cc4e1fa2ac0c5fa590566308300c5fa104a0cc5f258c9c5f82ec1770d4c89f7e8a77d90ffe95cb28fffe9dd1500009090"/>
+            <Line Type="bytes" Address="0x017b4e80" Value="4183bd88040000000f8ecd0000004154415631db498bbcdd801c00004531e4488d05fa3b01004839077529488b4f684885c97420488d05c53a010048390175148b477083f801770c488d04404c8da4c150050000e87701000090909075424d85e474190fb7477a66c7477a00004d8b342441090424f7d04121442404488b07498bb550200000909090909090909090909090ff50104d85e4742d4d893424eb274d85e47422488b05641a8400e8cf11000090750f418b4c2404f7d141230c24660b4f7a66894f7a48ffc3413b9d880400000f8c3dffffff415e415ce9f9c10bff"/>
+            <Line Type="bytes" Address="0x00886d71" Value="48c7407400000000909090"/>
+            <Line Type="bytes" Address="0x00886bfb" Value="48c7477400000000909090"/>
+            <Line Type="bytes" Address="0x017b5310" Value="c5fa1015e8faffffc4c16a5c5520c5ea5f15defaffffc5ea51d2c5ea5c15cefaffffc5e85715d6faffffc5e8c6d200c3"/>
+            <Line Type="bytes" Address="0x017b5340" Value="c5fa1015b8faffffc4c16a5c5528c5ea5f15aefaffffc5ea51d2c5ea5c159efaffffc5e85715a6faffffc5e8c6d200c3"/>
+            <Line Type="bytes" Address="0x017b5370" Value="c4c17a108c24d0030000c5f828d1c5e854158afaffffc5e857d1c5ea5c156efaffffc5e8571576faffffc5ea5f1562faffffc5ea51d2c5ea5c1552faffffc5e857155afaffffc5f0540d52faffffc5f056cac3"/>
+            <Line Type="bytes" Address="0x010b00c2" Value="e9594d7000909090"/>
+            <Line Type="bytes" Address="0x0087111f" Value="e95c3df400909090"/>
+            <Line Type="bytes" Address="0x017b5400" Value="488b05511484004885c0746cc5fa1045b4c5f057c9c5f82ec1765de81f0d000072567446c744241800010000c745b40000000083bae0000000007f3c488b42404885c0740983b8a0000000007f2a488b42604885c0740983b800040000007f18b8ffffffffe90a13a1ffc5fa5905cefbffffc5fa1145b490e85314a1ffe9f212a1ff"/>
+            <Line Type="bytes" Address="0x011c676f" Value="e98cec5e00"/>
+            <Line Type="bytes" Address="0x017b5490" Value="ffcbd1e83245280f85ff14a1ffc6452a00807d29000f843515a1ff5051525657415041514152415341544155415641574883ec184189f548c78538ffffffffffffff4585ff0f8eb7000000410fbf042483f80d7e05e98b00000083f8010f8c82000000410fbf54240283fa02744583fa01757283f801750d41817c24040000803f7562eb2e83f802750a41837c2404007553eb1f83f804750a41837c2404007544eb1083f806753d41817c24040000803f7532488b45904885c07429488b40284885c07420488b7d80488b7588418b54240c488d0c24ffd0a80174094c89a538ffffffeb27b8100000006641833c24327c05b8200000004901c441ffcfe940ffffff41f6c5017422c6452a014883c418415f415e415d415c415b415a415941585f5e5a5958e92614a1ff4883c418415f415e415d415c415b415a415941585f5e5a5958e9c413a1ff"/>
+            <Line Type="bytes" Address="0x011c6993" Value="e9f8ea5e0090909090"/>
+            <Line Type="bytes" Address="0x017b55e0" Value="0fb64d2ac1e108894c2418e9541ca1ff"/>
+            <Line Type="bytes" Address="0x011c723c" Value="e99fe35e00909090"/>
+            <Line Type="bytes" Address="0x017b55f0" Value="410fbf0c24807d290074184c3ba538ffffff730f83f90d740f83f90e740a83f9137305e96d16a1ff41b601e9f01aa1ff"/>
+            <Line Type="bytes" Address="0x011c6c80" Value="e96be95e00"/>
+            <Line Type="bytes" Address="0x017b5620" Value="807d290074094c3ba538ffffff720441894510c5fa11459ce90016a1ff"/>
+            <Line Type="bytes" Address="0x011c6c34" Value="e9e7e95e0090909090"/>
+            <Line Type="bytes" Address="0x017b5640" Value="488b05111284004885c0744ec5fa1045b4c5f057c9c5f82ec1763fe8df0a000072387428c744241800010000c745b40000000083ba8c000000007f1e837a68007f18b8ffffffffe99ee6a3ffc5fa5905acf9ffffc5fa1145b490e8e1e7a3ffe986e6a3ff"/>
+            <Line Type="bytes" Address="0x011f3d25" Value="e916195c00"/>
+            <Line Type="bytes" Address="0x017b56b0" Value="41ffcdd1e83245280f8596e8a3ffc6452a00807d29000f84d4e8a3ff5051525657415041514152415341544155415641574883ec184189cd48c78538ffffffffffffff4585ff0f8ec8000000410fbf042483f80d7e05e98e00000083f8010f8c85000000410fbf54240283fa02744583fa01757583f801750d41817c24040000803f7565eb2e83f802750a41837c2404007556eb1f83f804750a41837c2404007547eb1083f806754041817c24040000803f7535488b45884885c0742c488b40284885c07423488bbd78ffffff488b7580418b54240c488d0c24ffd0a80174094c89a538ffffffeb35b8200000006641833c24127f13410fbf54240283ea0d83fa057605b8100000004901c441ffcfe92fffffff41f6c5017422c6452a014883c418415f415e415d415c415b415a415941585f5e5a5958e9b4e7a3ff4883c418415f415e415d415c415b415a415941585f5e5a5958e94ae7a3ff"/>
+            <Line Type="bytes" Address="0x011f3f4a" Value="e961175c009090909090"/>
+            <Line Type="bytes" Address="0x017b5810" Value="0fb64d2ac1e108894c2418e917f0a3ff"/>
+            <Line Type="bytes" Address="0x011f482f" Value="e9dc0f5c00909090"/>
+            <Line Type="bytes" Address="0x017b5820" Value="410fbf0c24807d290074184c3ba538ffffff730f83f90d740f83f90e740a83f9137305e9fde9a3ff41b601e9b0eea3ff"/>
+            <Line Type="bytes" Address="0x011f4240" Value="e9db155c00"/>
+            <Line Type="bytes" Address="0x017b5850" Value="807d290074094c3ba538ffffff7203894210c5fa11459ce983e9a3ff"/>
+            <Line Type="bytes" Address="0x011f41e7" Value="e964165c00909090"/>
+            <Line Type="bytes" Address="0x017b5870" Value="488b05e10f84004885c07457c5fa1045b4c5f057c9c5f82ec17648e8af08000072417431c744241800010000c745b400000000837a18007f2a488b42084885c0740983b818010000007f18b8ffffffffe9cd3da1ffc5fa590573f7ffffc5fa1145b490e8283fa1ffe9b53da1ff"/>
+            <Line Type="bytes" Address="0x011c968d" Value="e9dec15e00"/>
+            <Line Type="bytes" Address="0x017b58e0" Value="ffc9d1e83245280f85ea3fa1ffc6452a00807d29000f842540a1ff5051525657415041514152415341544155415641574883ec184189f548c78538ffffffffffffff4585ff0f8ebc000000410fbf042483f80d7e05e98c00000083f8010f8c83000000410fbf54240283fa02744583fa01757383f801750d41817c24040000803f7563eb2e83f802750a41837c2404007554eb1f83f804750a41837c2404007545eb1083f806753e41817c24040000803f7533488b4424504885c07429488b40284885c07420488b7d80488b7588418b54240c488d0c24ffd0a80174094c89a538ffffffeb2bb820000000410fbf1424ffca83fa127305b8100000004901c441ffcfe93bffffff41f6c5017422c6452a014883c418415f415e415d415c415b415a415941585f5e5a5958e9113fa1ff4883c418415f415e415d415c415b415a415941585f5e5a5958e9aa3ea1ff"/>
+            <Line Type="bytes" Address="0x011c98ce" Value="e90dc05e0090909090"/>
+            <Line Type="bytes" Address="0x017b5a30" Value="0fb64d2ac1e108894c2418e98847a1ff"/>
+            <Line Type="bytes" Address="0x011ca1c0" Value="e96bb85e00909090"/>
+            <Line Type="bytes" Address="0x017b5a40" Value="410fbf0c24807d290074184c3ba538ffffff730f83f90d740f83f90e740a83f9137305e95d41a1ff41b601e90046a1ff"/>
+            <Line Type="bytes" Address="0x011c9bc0" Value="e97bbe5e00"/>
+            <Line Type="bytes" Address="0x017b5a70" Value="807d290074094c3ba538ffffff7203894210c5fa11459ce9ed40a1ff"/>
+            <Line Type="bytes" Address="0x011c9b71" Value="e9fabe5e00909090"/>
+            <Line Type="bytes" Address="0x011c6857" Value="e8a4f75e00"/>
+            <Line Type="bytes" Address="0x017b6000" Value="807d89000f849100000083bbfc010000000f8584000000488d9360bdfeff83bab0010000000f8470000000488b8aa00100004885c90f84600000008b411cffc883f8030f8752000000ffc0488b92600100004885d20f8440000000488b7b188b72103b77100f8530000000488bb210010000493b360f85200000008983fc010000c5fa6f4140c5fa7f8320020000c5fa6f4150c5fa7f8330020000c5fa1045b4c3"/>
+            <Line Type="bytes" Address="0x00886764" Value="e8c2f9f2009090"/>
+            <Line Type="bytes" Address="0x017b6100" Value="80780900751a41807c24f9407c0c807f77007510c6477901eb0ac6477700eb04c647790031c980780900c30f974377408a7379c64379004008731e8b7370c35183b888040000007e2d488b88801c00004885c9742180791e00753483b888040000017e12488b88881c00004885c9740680791e0075198b889c1200006bc901c1c90281f9ffffff3f0f97c184c959c3f959c3"/>
+            <Line Type="bytes" Address="0x017b5050" Value="c5fa1085ecfdffffc5fa5905e0ffffff418b859c120000ffc06bc001c1c8023dffffff3f0f97c084c0c3"/>
+            <Line Type="bytes" Address="0x017b5040" Value="00008040"/>
+            <Line Type="bytes" Address="0x017b5080" Value="c5fa101578fdffffc4c16a5c5520c5ea5f156efdffff488d6424e0c5fc111c24c5ea51d2c5ea51d2c5f828dac5f828d3c5fc101c24488d642420c5ea5c153efdffffc5e8571546fdffffc5e8c6d200c3"/>
+            <Line Type="bytes" Address="0x017b50d0" Value="c5fa101528fdffffc4c16a5c5528c5ea5f151efdffff488d6424e0c5fc111c24c5ea51d2c5ea51d2c5f828dac5f828d3c5fc101c24488d642420c5ea5c15eefcffffc5e85715f6fcffffc5e8c6d200c3"/>
+            <Line Type="bytes" Address="0x017b5120" Value="c4c17a108c24d0030000c5f828d1c5e85415dafcffffc5e857d1c5ea5c15befcffffc5e85715c6fcffffc5ea5f15b2fcffff488d6424e0c5fc111c24c5ea51d2c5ea51d2c5f828dac5f828d3c5fc101c24488d642420c5ea5c1582fcffffc5e857158afcffffc5f0540d82fcffffc5f056cac3"/>
+            <Line Type="bytes" Address="0x0089b464" Value="e897aef100"/>
+            <Line Type="bytes" Address="0x017b6300" Value="488b05510584004885c00f8401010000488d15e90c84004c89e9482b88181f0000741b4883f9600f85e400000083b888040000020f8cd70000004883c2188b889c120000ffc1c1e9024c392a0f85a700000089c82b42080f84ac00000083f8010f85930000008b420c448b421025ffffff7f4181e0ffffff7f4189c14509c174784439c00f97c0c5fa7e4db8c5f054158c000000c4e37904dab1c5f82ed3410f97c04438c07452c5ea5de3c5ea5febc5d2592d89000000c5f82ee5763cc5ea59d2c5e259dbc5ea58d3c5ea51d2c5e8c6d200c5e859155600000084c07506c4e37904d2b1c5f8281d34000000c5e055c9c5f056cac5f9d64db84c892a894a08488b45b84889420ceb08488b420c488945b8c5fa104db8c3909090909090909090ffffff7fffffff7fffffff7fffffff7fc555353f07b4343f000000000000000098895e3f909090909090909090909090c5fa5cc1c5fa5c052c000000c5fa590528000000c5fa2cf885ff7e15b850c3000039c70f4ff8ff158c984e00e9689d8ffff390e9619d8fff17b7d13900247449"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="FPS - 240" Note="Enable only one FPS patch. Includes fixes for R2 interactions, player movement and zombie animations. Set Vblank Frequency to 240 Hz for this target." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x00850001" Value="60090000"/>
+            <Line Type="bytes" Address="0x00893e85" Value="e8f611f20090"/>
+            <Line Type="bytes" Address="0x00893f02" Value="e8d911f20090"/>
+            <Line Type="bytes" Address="0x013bd9f0" Value="0cec223e0cec223e0cec223e0cec223e"/>
+            <Line Type="bytes" Address="0x013bda5c" Value="80bda43c"/>
+            <Line Type="bytes" Address="0x013bda60" Value="fe6281bd"/>
+            <Line Type="bytes" Address="0x011f04f7" Value="e8444c5c009090909090"/>
+            <Line Type="bytes" Address="0x01088296" Value="be00000000"/>
+            <Line Type="bytes" Address="0x010a78ac" Value="c745bc03000000"/>
+            <Line Type="bytes" Address="0x01088892" Value="e909d27200909090"/>
+            <Line Type="bytes" Address="0x017b5aa0" Value="418b763883f8020f82262e8dffe9e82d8dff"/>
+            <Line Type="bytes" Address="0x013b8034" Value="00007043"/>
+            <Line Type="bytes" Address="0x008b6a5a" Value="8988883b"/>
+            <Line Type="bytes" Address="0x008b6a66" Value="00007043"/>
+            <Line Type="bytes" Address="0x013c5c58" Value="44f5783f"/>
+            <Line Type="bytes" Address="0x008b88c1" Value="8988883b"/>
+            <Line Type="bytes" Address="0x013c5c78" Value="00007043"/>
+            <Line Type="bytes" Address="0x009f8f4d" Value="8988883b"/>
+            <Line Type="bytes" Address="0x013c603c" Value="8988883b"/>
+            <Line Type="bytes" Address="0x013bb4a8" Value="8988883b"/>
+            <Line Type="bytes" Address="0x013bb4ac" Value="8988883b"/>
+            <Line Type="bytes" Address="0x01685914" Value="8988883b"/>
+            <Line Type="bytes" Address="0x017b4e00" Value="0000803f"/>
+            <Line Type="bytes" Address="0x017b4e04" Value="00000000"/>
+            <Line Type="bytes" Address="0x017b4e10" Value="00000080000000800000008000000080"/>
+            <Line Type="bytes" Address="0x017b4e20" Value="e8eb168dff488945d8488b4b184885c9742f488b53084885d27426488b4118482b45d87e1cc4e1fa2ac0c5fa590566308300c5fa104a0cc5f258c9c5f82ec1770d4c89f7e8a77d90ffe95cb28fffe9dd1500009090"/>
+            <Line Type="bytes" Address="0x017b4e80" Value="4183bd88040000000f8ecd0000004154415631db498bbcdd801c00004531e4488d05fa3b01004839077529488b4f684885c97420488d05c53a010048390175148b477083f801770c488d04404c8da4c150050000e87701000090909075424d85e474190fb7477a66c7477a00004d8b342441090424f7d04121442404488b07498bb550200000909090909090909090909090ff50104d85e4742d4d893424eb274d85e47422488b05641a8400e8cf11000090750f418b4c2404f7d141230c24660b4f7a66894f7a48ffc3413b9d880400000f8c3dffffff415e415ce9f9c10bff"/>
+            <Line Type="bytes" Address="0x00886d71" Value="48c7407400000000909090"/>
+            <Line Type="bytes" Address="0x00886bfb" Value="48c7477400000000909090"/>
+            <Line Type="bytes" Address="0x017b5310" Value="c5fa1015e8faffffc4c16a5c5520c5ea5f15defaffffc5ea51d2c5ea5c15cefaffffc5e85715d6faffffc5e8c6d200c3"/>
+            <Line Type="bytes" Address="0x017b5340" Value="c5fa1015b8faffffc4c16a5c5528c5ea5f15aefaffffc5ea51d2c5ea5c159efaffffc5e85715a6faffffc5e8c6d200c3"/>
+            <Line Type="bytes" Address="0x017b5370" Value="c4c17a108c24d0030000c5f828d1c5e854158afaffffc5e857d1c5ea5c156efaffffc5e8571576faffffc5ea5f1562faffffc5ea51d2c5ea5c1552faffffc5e857155afaffffc5f0540d52faffffc5f056cac3"/>
+            <Line Type="bytes" Address="0x010b00c2" Value="e9594d7000909090"/>
+            <Line Type="bytes" Address="0x0087111f" Value="e95c3df400909090"/>
+            <Line Type="bytes" Address="0x017b5400" Value="488b05511484004885c0746cc5fa1045b4c5f057c9c5f82ec1765de81f0d000072567446c744241800010000c745b40000000083bae0000000007f3c488b42404885c0740983b8a0000000007f2a488b42604885c0740983b800040000007f18b8ffffffffe90a13a1ffc5fa5905cefbffffc5fa1145b490e85314a1ffe9f212a1ff"/>
+            <Line Type="bytes" Address="0x011c676f" Value="e98cec5e00"/>
+            <Line Type="bytes" Address="0x017b5490" Value="ffcbd1e83245280f85ff14a1ffc6452a00807d29000f843515a1ff5051525657415041514152415341544155415641574883ec184189f548c78538ffffffffffffff4585ff0f8eb7000000410fbf042483f80d7e05e98b00000083f8010f8c82000000410fbf54240283fa02744583fa01757283f801750d41817c24040000803f7562eb2e83f802750a41837c2404007553eb1f83f804750a41837c2404007544eb1083f806753d41817c24040000803f7532488b45904885c07429488b40284885c07420488b7d80488b7588418b54240c488d0c24ffd0a80174094c89a538ffffffeb27b8100000006641833c24327c05b8200000004901c441ffcfe940ffffff41f6c5017422c6452a014883c418415f415e415d415c415b415a415941585f5e5a5958e92614a1ff4883c418415f415e415d415c415b415a415941585f5e5a5958e9c413a1ff"/>
+            <Line Type="bytes" Address="0x011c6993" Value="e9f8ea5e0090909090"/>
+            <Line Type="bytes" Address="0x017b55e0" Value="0fb64d2ac1e108894c2418e9541ca1ff"/>
+            <Line Type="bytes" Address="0x011c723c" Value="e99fe35e00909090"/>
+            <Line Type="bytes" Address="0x017b55f0" Value="410fbf0c24807d290074184c3ba538ffffff730f83f90d740f83f90e740a83f9137305e96d16a1ff41b601e9f01aa1ff"/>
+            <Line Type="bytes" Address="0x011c6c80" Value="e96be95e00"/>
+            <Line Type="bytes" Address="0x017b5620" Value="807d290074094c3ba538ffffff720441894510c5fa11459ce90016a1ff"/>
+            <Line Type="bytes" Address="0x011c6c34" Value="e9e7e95e0090909090"/>
+            <Line Type="bytes" Address="0x017b5640" Value="488b05111284004885c0744ec5fa1045b4c5f057c9c5f82ec1763fe8df0a000072387428c744241800010000c745b40000000083ba8c000000007f1e837a68007f18b8ffffffffe99ee6a3ffc5fa5905acf9ffffc5fa1145b490e8e1e7a3ffe986e6a3ff"/>
+            <Line Type="bytes" Address="0x011f3d25" Value="e916195c00"/>
+            <Line Type="bytes" Address="0x017b56b0" Value="41ffcdd1e83245280f8596e8a3ffc6452a00807d29000f84d4e8a3ff5051525657415041514152415341544155415641574883ec184189cd48c78538ffffffffffffff4585ff0f8ec8000000410fbf042483f80d7e05e98e00000083f8010f8c85000000410fbf54240283fa02744583fa01757583f801750d41817c24040000803f7565eb2e83f802750a41837c2404007556eb1f83f804750a41837c2404007547eb1083f806754041817c24040000803f7535488b45884885c0742c488b40284885c07423488bbd78ffffff488b7580418b54240c488d0c24ffd0a80174094c89a538ffffffeb35b8200000006641833c24127f13410fbf54240283ea0d83fa057605b8100000004901c441ffcfe92fffffff41f6c5017422c6452a014883c418415f415e415d415c415b415a415941585f5e5a5958e9b4e7a3ff4883c418415f415e415d415c415b415a415941585f5e5a5958e94ae7a3ff"/>
+            <Line Type="bytes" Address="0x011f3f4a" Value="e961175c009090909090"/>
+            <Line Type="bytes" Address="0x017b5810" Value="0fb64d2ac1e108894c2418e917f0a3ff"/>
+            <Line Type="bytes" Address="0x011f482f" Value="e9dc0f5c00909090"/>
+            <Line Type="bytes" Address="0x017b5820" Value="410fbf0c24807d290074184c3ba538ffffff730f83f90d740f83f90e740a83f9137305e9fde9a3ff41b601e9b0eea3ff"/>
+            <Line Type="bytes" Address="0x011f4240" Value="e9db155c00"/>
+            <Line Type="bytes" Address="0x017b5850" Value="807d290074094c3ba538ffffff7203894210c5fa11459ce983e9a3ff"/>
+            <Line Type="bytes" Address="0x011f41e7" Value="e964165c00909090"/>
+            <Line Type="bytes" Address="0x017b5870" Value="488b05e10f84004885c07457c5fa1045b4c5f057c9c5f82ec17648e8af08000072417431c744241800010000c745b400000000837a18007f2a488b42084885c0740983b818010000007f18b8ffffffffe9cd3da1ffc5fa590573f7ffffc5fa1145b490e8283fa1ffe9b53da1ff"/>
+            <Line Type="bytes" Address="0x011c968d" Value="e9dec15e00"/>
+            <Line Type="bytes" Address="0x017b58e0" Value="ffc9d1e83245280f85ea3fa1ffc6452a00807d29000f842540a1ff5051525657415041514152415341544155415641574883ec184189f548c78538ffffffffffffff4585ff0f8ebc000000410fbf042483f80d7e05e98c00000083f8010f8c83000000410fbf54240283fa02744583fa01757383f801750d41817c24040000803f7563eb2e83f802750a41837c2404007554eb1f83f804750a41837c2404007545eb1083f806753e41817c24040000803f7533488b4424504885c07429488b40284885c07420488b7d80488b7588418b54240c488d0c24ffd0a80174094c89a538ffffffeb2bb820000000410fbf1424ffca83fa127305b8100000004901c441ffcfe93bffffff41f6c5017422c6452a014883c418415f415e415d415c415b415a415941585f5e5a5958e9113fa1ff4883c418415f415e415d415c415b415a415941585f5e5a5958e9aa3ea1ff"/>
+            <Line Type="bytes" Address="0x011c98ce" Value="e90dc05e0090909090"/>
+            <Line Type="bytes" Address="0x017b5a30" Value="0fb64d2ac1e108894c2418e98847a1ff"/>
+            <Line Type="bytes" Address="0x011ca1c0" Value="e96bb85e00909090"/>
+            <Line Type="bytes" Address="0x017b5a40" Value="410fbf0c24807d290074184c3ba538ffffff730f83f90d740f83f90e740a83f9137305e95d41a1ff41b601e90046a1ff"/>
+            <Line Type="bytes" Address="0x011c9bc0" Value="e97bbe5e00"/>
+            <Line Type="bytes" Address="0x017b5a70" Value="807d290074094c3ba538ffffff7203894210c5fa11459ce9ed40a1ff"/>
+            <Line Type="bytes" Address="0x011c9b71" Value="e9fabe5e00909090"/>
+            <Line Type="bytes" Address="0x011c6857" Value="e8a4f75e00"/>
+            <Line Type="bytes" Address="0x017b6000" Value="807d89000f849100000083bbfc010000000f8584000000488d9360bdfeff83bab0010000000f8470000000488b8aa00100004885c90f84600000008b411cffc883f8030f8752000000ffc0488b92600100004885d20f8440000000488b7b188b72103b77100f8530000000488bb210010000493b360f85200000008983fc010000c5fa6f4140c5fa7f8320020000c5fa6f4150c5fa7f8330020000c5fa1045b4c3"/>
+            <Line Type="bytes" Address="0x00886764" Value="e8c2f9f2009090"/>
+            <Line Type="bytes" Address="0x017b6100" Value="80780900751a41807c24f9407c0c807f77007510c6477901eb0ac6477700eb04c647790031c980780900c30f974377408a7379c64379004008731e8b7370c35183b888040000007e2d488b88801c00004885c9742180791e00753483b888040000017e12488b88881c00004885c9740680791e0075198b889c1200006bc901c1c90381f9ffffff1f0f97c184c959c3f959c3"/>
+            <Line Type="bytes" Address="0x017b5050" Value="c5fa1085ecfdffffc5fa5905e0ffffff418b859c120000ffc06bc001c1c8033dffffff1f0f97c084c0c3"/>
+            <Line Type="bytes" Address="0x017b5040" Value="00000041"/>
+            <Line Type="bytes" Address="0x017b5080" Value="c5fa101578fdffffc4c16a5c5520c5ea5f156efdffff488d6424e0c5fc111c24c5ea51d2c5ea51d2c5ea51d2c5f828dac5f828d3c5fc101c24488d642420c5ea5c153afdffffc5e8571542fdffffc5e8c6d200c3"/>
+            <Line Type="bytes" Address="0x017b50e0" Value="c5fa101518fdffffc4c16a5c5528c5ea5f150efdffff488d6424e0c5fc111c24c5ea51d2c5ea51d2c5ea51d2c5f828dac5f828d3c5fc101c24488d642420c5ea5c15dafcffffc5e85715e2fcffffc5e8c6d200c3"/>
+            <Line Type="bytes" Address="0x017b5140" Value="c4c17a108c24d0030000c5f828d1c5e85415bafcffffc5e857d1c5ea5c159efcffffc5e85715a6fcffffc5ea5f1592fcffff488d6424e0c5fc111c24c5ea51d2c5ea51d2c5ea51d2c5f828dac5f828d3c5fc101c24488d642420c5ea5c155efcffffc5e8571566fcffffc5f0540d5efcffffc5f056cac3"/>
+            <Line Type="bytes" Address="0x0089b464" Value="e897aef100"/>
+            <Line Type="bytes" Address="0x017b6300" Value="488b05510584004885c00f8401010000488d15e90c84004c89e9482b88181f0000741b4883f9600f85e400000083b888040000020f8cd70000004883c2188b889c120000ffc1c1e9034c392a0f85a700000089c82b42080f84ac00000083f8010f85930000008b420c448b421025ffffff7f4181e0ffffff7f4189c14509c174784439c00f97c0c5fa7e4db8c5f054158c000000c4e37904dab1c5f82ed3410f97c04438c07452c5ea5de3c5ea5febc5d2592d89000000c5f82ee5763cc5ea59d2c5e259dbc5ea58d3c5ea51d2c5e8c6d200c5e859155600000084c07506c4e37904d2b1c5f8281d34000000c5e055c9c5f056cac5f9d64db84c892a894a08488b45b84889420ceb08488b420c488945b8c5fa104db8c3909090909090909090ffffff7fffffff7fffffff7fffffff7fc555353f07b4343f000000000000000098895e3f909090909090909090909090c5fa5cc1c5fa5c052c000000c5fa590528000000c5fa2cf885ff7e15b850c3000039c70f4ff8ff158c984e00e9689d8ffff390e9619d8fff17b7d13900247449"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Bug Fix - Vertex Explosions (High FPS / High Resolution)" Note="Recommended for high FPS or high resolutions. Prevents missing or stretched geometry when the vertex queue fills up." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x010e5958" Value="0f8fa2086d00"/>
+            <Line Type="bytes" Address="0x017b6200" Value="5756525157488b07ff5010488b3c24488b07ff50185f595a5e5fe931f792ff"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Rendering - Balanced Lighting" Note="Trims a few lighting passes with little visual impact." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x0085a932" Value="4183ff04"/>
+            <Line Type="bytes" Address="0x0085a93c" Value="4183fc03"/>
+            <Line Type="bytes" Address="0x0085ad56" Value="4183fc04"/>
+            <Line Type="bytes" Address="0x0085af42" Value="4183fc03"/>
+            <Line Type="bytes" Address="0x0085afb3" Value="4183fc03"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Rendering - Reduced Auxiliary Rendering" Note="Skips an auxiliary render pass. Also hides the entire HUD." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x00851925" Value="9090909090"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Rendering - Disable FXAA" Note="Replaces FXAA with a single texture sample. Also affects menus." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x0111b3c7" Value="e834b26900"/>
+            <Line Type="bytes" Address="0x017b6600" Value="4885d2746a8b0285c0746448c1e00848b9ff03ebbe62000000483908755148b95a9f77d9174ef18448398828030000753e4883ec38c5fa6f02c5fa6f4a10c5fa6f5220c5fa7f0424c5fa7f4c2410c5fa7f542420488d05a500000048c1e8088904244889e2e87ebfb9ff4883c438c3e974bfb9ff"/>
+            <Line Type="bytes" Address="0x017b6700" Value="ff03ebbe090000007e0492be7e0afebe1003fcbe000050c8000154c8010051c8010155c8000780f014006100700f8cbff202067e1204febe0003005e0207025e0f1c00f800010000000081bf000080bf4f72625368647207054c000000000000313059504f434e4400000000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead Nation: Apocalypse Edition" Name="Misc - Skip Offline World Map Error" Note="Skips the network error dialog when opening the world map offline." Author="cuesta4" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x01262edb" Value="909090909090"/>
+        </PatchList>
+    </Metadata>
+</Patch>
