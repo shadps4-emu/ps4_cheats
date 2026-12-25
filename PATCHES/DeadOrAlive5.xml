@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA01627</ID>
+    </TitleID>
+    <Metadata Title="Dead or Alive 5 Last Round" Name="DLC characters unlock" Note="Characters treated as owned (state 3)" Author="" PatchVer="1.0" AppVer="01.19" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x008c0431" Value="eb"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Dead or Alive 5 Last Round" Name="DLC costumes unlock" Note="Registered costumes treated as owned" Author="" PatchVer="1.0" AppVer="01.19" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x008c054a" Value="eb"/>
+            <Line Type="bytes" Address="0x008c0576" Value="e94c01000090"/>
+        </PatchList>
+    </Metadata>
+</Patch>
