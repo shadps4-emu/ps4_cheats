@@ -3,7 +3,7 @@
     <TitleID>
         <ID>CUSA06549</ID>
     </TitleID>
-    <Metadata Title="LEGO® CITY UNDERCOVER" Name="Resolution 640x360" Note="Sets internal resolution to 640x360\n(default is 1920x1080)" Author="Toccata" PatchVer="1.0" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
+    <Metadata Title="LEGO® CITY UNDERCOVER" Name="Resolution 640x360" Note="Sets internal resolution to 640x360\n(default is 1920x1080)" Author="Toccata" PatchVer="1.01" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
         <PatchList>
             <Line Type="bytes" Address="0x00dd65b9" Value="8002"/>
             <Line Type="bytes" Address="0x00dd65be" Value="6801"/>
@@ -11,7 +11,7 @@
             <Line Type="bytes" Address="0x01459694" Value="8002000068010000"/>
         </PatchList>
     </Metadata>
-    <Metadata Title="LEGO® CITY UNDERCOVER" Name="Resolution 2560x1440" Note="Sets internal resolution to 2560x1440\n(default is 1920x1080)" Author="Toccata" PatchVer="1.0" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
+    <Metadata Title="LEGO® CITY UNDERCOVER" Name="Resolution 2560x1440" Note="Sets internal resolution to 2560x1440\n(default is 1920x1080)" Author="Toccata" PatchVer="1.01" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
         <PatchList>
             <Line Type="bytes" Address="0x00dd65b9" Value="000a"/>
             <Line Type="bytes" Address="0x00dd65be" Value="a005"/>
@@ -19,12 +19,28 @@
             <Line Type="bytes" Address="0x01459694" Value="000a0000a0050000"/>
         </PatchList>
     </Metadata>
-    <Metadata Title="LEGO® CITY UNDERCOVER" Name="Resolution 3840x2160" Note="Sets internal resolution to 3840x2160\n(default is 1920x1080)" Author="Toccata" PatchVer="1.0" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
+    <Metadata Title="LEGO® CITY UNDERCOVER" Name="Resolution 3840x2160" Note="Sets internal resolution to 3840x2160\n(default is 1920x1080)" Author="Toccata" PatchVer="1.01" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
         <PatchList>
             <Line Type="bytes" Address="0x00dd65b9" Value="000f"/>
             <Line Type="bytes" Address="0x00dd65be" Value="7008"/>
             <Line Type="bytes" Address="0x014596a4" Value="000f000070080000"/>
             <Line Type="bytes" Address="0x01459694" Value="000f000070080000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="LEGO® CITY UNDERCOVER" Name="60 FPS (Stabilized with Triple Buffering)" Author="Toccata" PatchVer="1.01" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x00dd675b" Value="41bd0200000090"/>
+            <Line Type="bytes" Address="0x01a7bd98" Value="03000000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="LEGO® CITY UNDERCOVER" Name="Disable Depth of Field" Note="Zeroes the DoF mip-blend scale and its derived sampling offsets." Author="Toccata" PatchVer="1.01" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x00dabd55" Value="c5f057c990"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="LEGO® CITY UNDERCOVER" Name="Shadow Resolution Increase" Note="Raises shadow map size from 1024 to 2048 (cube maps 512 to 1024)" Author="Toccata" PatchVer="1.01" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x01a7bbe0" Value="00080000"/>
         </PatchList>
     </Metadata>
 </Patch>
