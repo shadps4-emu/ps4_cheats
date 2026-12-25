@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA25325</ID>
+    </TitleID>
+    <Metadata Title="Guilty Gear -Strive-" Name="Unlock all DLC" Note="Forces the DLC ownership check (FUN_01d6fac0) to return true" Author="Toccata" PatchVer="1.0" AppVer="01.51" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x01d6fac0" Value="B801000000C3"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Guilty Gear -Strive-" Name="Resolution 2560x1440 (requires NeoMode on)" Note="Engine display size (FUN_02604420)" Author="Toccata" PatchVer="1.0" AppVer="01.51" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x02604495" Value="00000000"/>
+            <Line Type="bytes" Address="0x0260449d" Value="000A0000A0050000"/>
+            <Line Type="bytes" Address="0x026044c2" Value="000A0000"/>
+            <Line Type="bytes" Address="0x026044c7" Value="A0050000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Guilty Gear -Strive-" Name="Resolution 3200x1800 (requires NeoMode on)" Note="Engine display size (FUN_02604420)" Author="Toccata" PatchVer="1.0" AppVer="01.51" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x02604495" Value="00000000"/>
+            <Line Type="bytes" Address="0x0260449d" Value="800C000008070000"/>
+            <Line Type="bytes" Address="0x026044c2" Value="800C0000"/>
+            <Line Type="bytes" Address="0x026044c7" Value="08070000"/>
+        </PatchList>
+    </Metadata>
+</Patch>
