@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA09903</ID>
+    </TitleID>
+    <Metadata Title="SOULCALIBUR™Ⅵ" Name="Resolution 640x360" Author="Toccata" PatchVer="1.0" AppVer="02.31" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x0133088a" Value="9090"/>
+            <Line Type="bytes" Address="0x013308a2" Value="9090"/>
+            <Line Type="bytes" Address="0x013308b5" Value="9090"/>
+            <Line Type="bytes" Address="0x013308c1" Value="9090"/>
+            <Line Type="bytes" Address="0x013308cc" Value="8002000068010000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="SOULCALIBUR™Ⅵ" Name="Resolution 1280x720" Author="Toccata" PatchVer="1.0" AppVer="02.31" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x0133088a" Value="9090"/>
+            <Line Type="bytes" Address="0x013308a2" Value="9090"/>
+            <Line Type="bytes" Address="0x013308b5" Value="9090"/>
+            <Line Type="bytes" Address="0x013308c1" Value="9090"/>
+            <Line Type="bytes" Address="0x013308cc" Value="00050000D0020000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="SOULCALIBUR™Ⅵ" Name="Resolution 1920x1080" Author="Toccata" PatchVer="1.0" AppVer="02.31" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x0133088a" Value="9090"/>
+            <Line Type="bytes" Address="0x013308a2" Value="9090"/>
+            <Line Type="bytes" Address="0x013308b5" Value="9090"/>
+            <Line Type="bytes" Address="0x013308c1" Value="9090"/>
+            <Line Type="bytes" Address="0x013308cc" Value="8007000038040000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="SOULCALIBUR™Ⅵ" Name="Resolution 2560x1440" Author="Toccata" PatchVer="1.0" AppVer="02.31" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x0133088a" Value="9090"/>
+            <Line Type="bytes" Address="0x013308a2" Value="9090"/>
+            <Line Type="bytes" Address="0x013308b5" Value="9090"/>
+            <Line Type="bytes" Address="0x013308c1" Value="9090"/>
+            <Line Type="bytes" Address="0x013308cc" Value="000A0000A0050000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="SOULCALIBUR™Ⅵ" Name="Resolution 3840x2160" Author="Toccata" PatchVer="1.0" AppVer="02.31" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x0133088a" Value="9090"/>
+            <Line Type="bytes" Address="0x013308a2" Value="9090"/>
+            <Line Type="bytes" Address="0x013308b5" Value="9090"/>
+            <Line Type="bytes" Address="0x013308c1" Value="9090"/>
+            <Line Type="bytes" Address="0x013308cc" Value="000F000070080000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="SOULCALIBUR™Ⅵ" Name="Disable Depth of Field" Author="Toccata" PatchVer="1.0" AppVer="02.31" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x011c07fe" Value="00"/>
+            <Line Type="bytes" Address="0x011c0807" Value="0A"/>
+        </PatchList>
+    </Metadata>
+</Patch>
