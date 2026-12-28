@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA09903</ID>
+    </TitleID>
+    <Metadata Title="SOULCALIBUR™Ⅵ" Name="Output 640x360 (renders 500x284)" Note="Use with PS4 Pro (Neo) mode off." Author="Toccata" PatchVer="1.0" AppVer="02.31" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x0133088a" Value="9090"/>
+            <Line Type="bytes" Address="0x013308a2" Value="9090"/>
+            <Line Type="bytes" Address="0x013308b5" Value="9090"/>
+            <Line Type="bytes" Address="0x013308c1" Value="9090"/>
+            <Line Type="bytes" Address="0x013308cc" Value="8002000068010000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="SOULCALIBUR™Ⅵ" Name="Output 1280x720 (renders 1000x564)" Note="Use with PS4 Pro (Neo) mode off." Author="Toccata" PatchVer="1.0" AppVer="02.31" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x0133088a" Value="9090"/>
+            <Line Type="bytes" Address="0x013308a2" Value="9090"/>
+            <Line Type="bytes" Address="0x013308b5" Value="9090"/>
+            <Line Type="bytes" Address="0x013308c1" Value="9090"/>
+            <Line Type="bytes" Address="0x013308cc" Value="00050000D0020000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="SOULCALIBUR™Ⅵ" Name="Output 2560x1440 (renders 2000x1124)" Note="Use with PS4 Pro (Neo) mode off." Author="Toccata" PatchVer="1.0" AppVer="02.31" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x0133088a" Value="9090"/>
+            <Line Type="bytes" Address="0x013308a2" Value="9090"/>
+            <Line Type="bytes" Address="0x013308b5" Value="9090"/>
+            <Line Type="bytes" Address="0x013308c1" Value="9090"/>
+            <Line Type="bytes" Address="0x013308cc" Value="000A0000A0050000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="SOULCALIBUR™Ⅵ" Name="Output 3840x2160 (renders 2996x1688)" Note="Use with PS4 Pro (Neo) mode off. In Neo mode the scene stays at 1920x1080." Author="Toccata" PatchVer="1.0" AppVer="02.31" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x0133088a" Value="9090"/>
+            <Line Type="bytes" Address="0x013308a2" Value="9090"/>
+            <Line Type="bytes" Address="0x013308b5" Value="9090"/>
+            <Line Type="bytes" Address="0x013308c1" Value="9090"/>
+            <Line Type="bytes" Address="0x013308cc" Value="000F000070080000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="SOULCALIBUR™Ⅵ" Name="Disable Depth of Field" Author="Toccata" PatchVer="1.0" AppVer="02.31" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x011c07fe" Value="00"/>
+            <Line Type="bytes" Address="0x011c0807" Value="0A"/>
+        </PatchList>
+    </Metadata>
+</Patch>
