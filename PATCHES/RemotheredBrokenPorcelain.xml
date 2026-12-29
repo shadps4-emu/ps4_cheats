@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA18357</ID>
+        <ID>CUSA18360</ID>
+    </TitleID>
+    <Metadata Title="Remothered: Broken Porcelain" Name="macOS Memory Workaround" Notes="Works around memory mapping issue on macOS." Author="mavethee" PatchVer="1.0" AppVer="02.00" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0xc91fb8" Value="80"/>
+            <Line Type="bytes" Address="0xc91fdd" Value="90"/>
+            <Line Type="bytes" Address="0xc91fff" Value="8002"/>
+            <Line Type="bytes" Address="0xc92011" Value="16"/>
+            <Line Type="bytes" Address="0xc92d4e" Value="80"/>
+            <Line Type="bytes" Address="0xc92d5d" Value="90"/>
+            <Line Type="bytes" Address="0xc92d7f" Value="8002"/>
+            <Line Type="bytes" Address="0xc92d91" Value="16"/>
+            <Line Type="bytes" Address="0xc9efd9" Value="C0"/>
+            <Line Type="bytes" Address="0xc9f0c6" Value="B0"/>
+            <Line Type="bytes" Address="0xc9f1ab" Value="80"/>
+            <Line Type="bytes" Address="0xc9f1d8" Value="90"/>
+            <Line Type="bytes" Address="0xc9f204" Value="A0"/>
+            <Line Type="bytes" Address="0x463b654" Value="80"/>
+            <Line Type="bytes" Address="0x463b664" Value="90"/>
+            <Line Type="bytes" Address="0x463b674" Value="A0"/>
+            <Line Type="bytes" Address="0x463b684" Value="B0"/>
+            <Line Type="bytes" Address="0x463b694" Value="D0"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Remothered: Broken Porcelain" Name="macOS Memory Workaround" Notes="Works around memory mapping issue on macOS." Author="mavethee" PatchVer="1.0" AppVer="01.00" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0xc93388" Value="80"/>
+            <Line Type="bytes" Address="0xc933ad" Value="90"/>
+            <Line Type="bytes" Address="0xc933cf" Value="8002"/>
+            <Line Type="bytes" Address="0xc933e1" Value="16"/>
+            <Line Type="bytes" Address="0xc9411e" Value="80"/>
+            <Line Type="bytes" Address="0xc9412d" Value="90"/>
+            <Line Type="bytes" Address="0xc9414f" Value="8002"/>
+            <Line Type="bytes" Address="0xc94161" Value="16"/>
+            <Line Type="bytes" Address="0xca03a9" Value="C0"/>
+            <Line Type="bytes" Address="0xca0496" Value="B0"/>
+            <Line Type="bytes" Address="0xca057b" Value="80"/>
+            <Line Type="bytes" Address="0xca05a8" Value="90"/>
+            <Line Type="bytes" Address="0xca05d4" Value="A0"/>
+            <Line Type="bytes" Address="0x463d3f4" Value="80"/>
+            <Line Type="bytes" Address="0x463d404" Value="90"/>
+            <Line Type="bytes" Address="0x463d414" Value="A0"/>
+            <Line Type="bytes" Address="0x463d424" Value="B0"/>
+            <Line Type="bytes" Address="0x463d434" Value="D0"/>
+        </PatchList>
+    </Metadata>
+</Patch>
