@@ -58,12 +58,8 @@
     <Metadata Title="The Quarry" Name="macOS Memory Workaround" Notes="Works around memory mapping issue on macOS." Author="mavethee" PatchVer="1.0" AppVer="01.00" AppElf="eboot.bin" isEnabled="false">
         <PatchList>
             <!-- 256MB direct map (0x4000000000 -> 0xb000000000) -->
-            <Line Type="byte" Address="0x3b8064a" Value="0xb0"/>
             <Line Type="byte" Address="0x3b9c7e1" Value="0xb0"/>
             <!-- 8GB Pool 1 reserve (0x1000000000 -> 0x8000000000) -->
-            <Line Type="byte" Address="0x3b2f662" Value="0x80"/>
-            <Line Type="byte" Address="0x3b5a9bc" Value="0x80"/>
-            <Line Type="byte" Address="0x3b80788" Value="0x80"/>
             <Line Type="byte" Address="0x3b9c8e1" Value="0x80"/>
             <Line Type="byte" Address="0x3b9d055" Value="0x80"/>
             <Line Type="byte" Address="0x3b9e942" Value="0x80"/>
@@ -75,11 +71,6 @@
             <Line Type="byte" Address="0x3c03ff1" Value="0x80"/>
             <Line Type="byte" Address="0x3c064fd" Value="0x80"/>
             <!-- 8GB Pool 2 reserve (0x2000000000 -> 0x9000000000) -->
-            <Line Type="byte" Address="0x3b475a2" Value="0x90"/>
-            <Line Type="byte" Address="0x3b57222" Value="0x90"/>
-            <Line Type="byte" Address="0x3b5815c" Value="0x90"/>
-            <Line Type="byte" Address="0x3b581be" Value="0x90"/>
-            <Line Type="byte" Address="0x3b806e9" Value="0x90"/>
             <Line Type="byte" Address="0x3b9c909" Value="0x90"/>
             <Line Type="byte" Address="0x3b9d11d" Value="0x90"/>
             <Line Type="byte" Address="0x3b9e8ac" Value="0x90"/>
@@ -92,7 +83,25 @@
             <Line Type="byte" Address="0x3c066b1" Value="0x90"/>
             <!-- 1GB Pool 3 reserve (0x3000000000 -> 0xa000000000) -->
             <Line Type="byte" Address="0x3b9c93c" Value="0xa0"/>
-            <!-- Pool table base addresses -->
+            <!-- Pool table base addresses and bounds -->
+            <Line Type="bytes16" Address="0x3b9d15d" Value="0x0280"/>
+            <Line Type="bytes16" Address="0x3b9e959" Value="0x0280"/>
+            <Line Type="bytes16" Address="0x3c028de" Value="0x0280"/>
+            <Line Type="bytes16" Address="0x3c02bda" Value="0x0280"/>
+            <Line Type="bytes16" Address="0x3c0315c" Value="0x0280"/>
+            <Line Type="bytes16" Address="0x3c035c9" Value="0x0280"/>
+            <Line Type="bytes16" Address="0x3c03e7e" Value="0x0280"/>
+            <Line Type="bytes16" Address="0x3c0407f" Value="0x0280"/>
+            <Line Type="bytes16" Address="0x3c066d2" Value="0x0280"/>
+            <Line Type="byte" Address="0x3b9d173" Value="0x0b"/>
+            <Line Type="byte" Address="0x3b9e96f" Value="0x0b"/>
+            <Line Type="byte" Address="0x3c028f4" Value="0x0b"/>
+            <Line Type="byte" Address="0x3c02bec" Value="0x0b"/>
+            <Line Type="byte" Address="0x3c03172" Value="0x0b"/>
+            <Line Type="byte" Address="0x3c035df" Value="0x0b"/>
+            <Line Type="byte" Address="0x3c03e94" Value="0x0b"/>
+            <Line Type="byte" Address="0x3c04093" Value="0x0b"/>
+            <Line Type="byte" Address="0x3c066e8" Value="0x0b"/>
             <Line Type="byte" Address="0x7c36d84" Value="0x80"/>
             <Line Type="byte" Address="0x7c36d94" Value="0x90"/>
             <Line Type="byte" Address="0x7c36da4" Value="0xa0"/>
