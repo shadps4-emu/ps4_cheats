@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA13152</ID>
+        <ID>CUSA13337</ID>
+    </TitleID>
+    <Metadata Title="The Sinking City" Name="macOS Memory Workaround" Notes="Works around memory mapping issue on macOS." Author="mavethee" PatchVer="1.0" AppVer="01.04" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0xf8009b" Value="80"/>
+            <Line Type="bytes" Address="0xf800bd" Value="90"/>
+            <Line Type="bytes" Address="0xf800e0" Value="8002"/>
+            <Line Type="bytes" Address="0xf800f8" Value="16"/>
+            <Line Type="bytes" Address="0xf80d5e" Value="80"/>
+            <Line Type="bytes" Address="0xf80d6d" Value="90"/>
+            <Line Type="bytes" Address="0xf80d8f" Value="8002"/>
+            <Line Type="bytes" Address="0xf80da6" Value="16"/>
+            <Line Type="bytes" Address="0xf96325" Value="C0"/>
+            <Line Type="bytes" Address="0xf96391" Value="B0"/>
+            <Line Type="bytes" Address="0xf9647b" Value="80"/>
+            <Line Type="bytes" Address="0xf964a8" Value="90"/>
+            <Line Type="bytes" Address="0xf964d4" Value="A0"/>
+            <Line Type="bytes" Address="0x40a3d94" Value="80"/>
+            <Line Type="bytes" Address="0x40a3da4" Value="90"/>
+            <Line Type="bytes" Address="0x40a3db4" Value="A0"/>
+            <Line Type="bytes" Address="0x40a3dc4" Value="B0"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="The Sinking City" Name="macOS Memory Workaround" Notes="Works around memory mapping issue on macOS." Author="mavethee" PatchVer="1.0" AppVer="01.00" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0xf933fb" Value="80"/>
+            <Line Type="bytes" Address="0xf9341d" Value="90"/>
+            <Line Type="bytes" Address="0xf93440" Value="8002"/>
+            <Line Type="bytes" Address="0xf93458" Value="16"/>
+            <Line Type="bytes" Address="0xf940be" Value="80"/>
+            <Line Type="bytes" Address="0xf940cd" Value="90"/>
+            <Line Type="bytes" Address="0xf940ef" Value="8002"/>
+            <Line Type="bytes" Address="0xf94106" Value="16"/>
+            <Line Type="bytes" Address="0xfa9685" Value="C0"/>
+            <Line Type="bytes" Address="0xfa96f1" Value="B0"/>
+            <Line Type="bytes" Address="0xfa97db" Value="80"/>
+            <Line Type="bytes" Address="0xfa9808" Value="90"/>
+            <Line Type="bytes" Address="0xfa9834" Value="A0"/>
+            <Line Type="bytes" Address="0x409d1b4" Value="80"/>
+            <Line Type="bytes" Address="0x409d1c4" Value="90"/>
+            <Line Type="bytes" Address="0x409d1d4" Value="A0"/>
+            <Line Type="bytes" Address="0x409d1e4" Value="B0"/>
+        </PatchList>
+    </Metadata>
+</Patch>
