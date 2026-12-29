@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA01499</ID>
+    </TitleID>
+    <Metadata Title="Mirror's Edge™ Catalyst" Name="macOS Memory Workaround" Notes="Works around memory mapping issue on macOS." Author="mavethee" PatchVer="1.0" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x45d55e" Value="80"/>
+            <Line Type="bytes" Address="0x1be8aa8" Value="80"/>
+            <Line Type="bytes" Address="0x1f64ea7" Value="7C"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Mirror's Edge™ Catalyst" Name="macOS Memory Workaround" Notes="Works around memory mapping issue on macOS." Author="mavethee" PatchVer="1.0" AppVer="01.00" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x45d55e" Value="80"/>
+            <Line Type="bytes" Address="0x1be3c18" Value="80"/>
+            <Line Type="bytes" Address="0x1f60017" Value="7C"/>
+        </PatchList>
+    </Metadata>
+</Patch>
